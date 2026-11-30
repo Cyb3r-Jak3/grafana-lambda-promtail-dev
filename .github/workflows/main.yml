@@ -30,7 +30,7 @@ jobs:
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
-          role-to-assume: arn:aws:iam::352158941399:role/public-ecr-deployer
+          role-to-assume: aws:iam::352158941399:role/public-ecr-deployer
           aws-region: us-east-1
 
       - name: Login to ECR
