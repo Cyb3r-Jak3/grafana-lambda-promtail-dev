@@ -27,12 +27,6 @@ jobs:
           go-version-file: ./src/go.mod
           cache-dependency-path: './src/go.sum'
 
-
-      - name: Debug OIDC Claims
-        uses: steve-todorov/oidc-debugger-action@v1
-        with:
-          audience: '${{ github.server_url }}/${{ github.repository }}'
-
       - name: Configure AWS Credentials
         uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
