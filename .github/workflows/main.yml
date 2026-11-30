@@ -8,6 +8,8 @@ jobs:
     permissions:
       contents: read
       id-token: write
+    env:
+      GO111MODULE: on
 
     steps:
       - name: Checkout code
