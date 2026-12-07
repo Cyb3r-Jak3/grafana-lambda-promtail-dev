@@ -72,3 +72,5 @@ dockers_v2:
       - "--cache-from=type=registry,ref=ghcr.io/cyb3r-jak3/promtail-aws-pusher:buildcache"
       - "--cache-to=type=registry,ref=ghcr.io/cyb3r-jak3/promtail-aws-pusher:buildcache,mode=max,image-manifest=true,oci-mediatypes=true"
     sbom: false
+    platforms:
+      - linux/arm64
