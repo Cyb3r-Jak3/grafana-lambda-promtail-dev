@@ -71,3 +71,4 @@ dockers_v2:
     flags:
       - "--cache-from=type=registry,ref=ghcr.io/cyb3r-jak3/promtail-aws-pusher:buildcache"
       - "--cache-to=type=registry,ref=ghcr.io/cyb3r-jak3/promtail-aws-pusher:buildcache,mode=max,image-manifest=true,oci-mediatypes=true"
+    sbom: false
