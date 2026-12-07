@@ -60,6 +60,7 @@ release:
 dockers_v2:
   - images:
     - "public.ecr.aws/h6t8s9o2/cyb3rjak3/grafana-lambda-promtail"
+    - "352158941399.dkr.ecr.us-east-2.amazonaws.com/grafana-lambda-promtail"
     annotations:
       "org.opencontainers.image.description": "Public Lambda Image"
       "org.opencontainers.image.created": "{{.Date}}"
