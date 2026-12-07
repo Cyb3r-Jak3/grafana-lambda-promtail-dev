@@ -41,10 +41,15 @@ jobs:
           role-to-assume: arn:aws:iam::352158941399:role/ecr-deployer
           aws-region: us-east-1
 
-      - name: Login to ECR
+      - name: Login to Public ECR
         uses: docker/login-action@v4
         with:
           registry: public.ecr.aws
+
+      - name: Login to ECR
+        uses: docker/login-action@v4
+        with:
+          registry: 352158941399.dkr.ecr.us-east-2.amazonaws.com
 
       - name: Login to GHCR
         uses: docker/login-action@v4
